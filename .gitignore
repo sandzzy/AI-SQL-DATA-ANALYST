@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+.venv
+venv/
+dist/
+build/
+*.egg-info/
+logs/
+
+# Node
+node_modules/
+frontend/dist/
+frontend/.env
+
+# Docker
+docker/mysql/data/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
